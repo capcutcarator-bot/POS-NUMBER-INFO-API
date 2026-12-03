@@ -1,0 +1,6 @@
+# BREACHING API — Requirements
+# Pure Python stdlib — zero external dependencies
+# Python 3.8+ required
+
+# ── For production hosting (optional but recommended) ──
+gunicorn==21.2.0        # WSGI server for Render/Railway/VPS
